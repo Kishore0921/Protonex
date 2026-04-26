@@ -1,0 +1,101 @@
+{
+  "lastUpdated": "2026-04-01",
+  "source": "Aggregated from LinkedIn, Indeed, Naukri job postings (2025-2026)",
+  "industries": [
+    {
+      "name": "Software Engineering",
+      "skills": [
+        {
+          "skill": "API Design & RESTful Services",
+          "category": "Backend Development",
+          "demandPercentage": 89,
+          "description": "Designing, building, and consuming RESTful APIs with proper HTTP methods, status codes, versioning, and documentation"
+        },
+        {
+          "skill": "System Design & Scalable Architecture",
+          "category": "Software Engineering",
+          "demandPercentage": 88,
+          "description": "Designing distributed, scalable, and maintainable software systems including load balancing, caching, and microservices"
+        },
+        {
+          "skill": "Cloud Infrastructure (AWS/GCP/Azure)",
+          "category": "DevOps & Cloud",
+          "demandPercentage": 85,
+          "description": "Provisioning, configuring, and managing cloud resources including compute, storage, networking, and serverless functions"
+        },
+        {
+          "skill": "Machine Learning Pipeline Deployment",
+          "category": "MLOps & Data Science",
+          "demandPercentage": 82,
+          "description": "End-to-end ML model training, evaluation, deployment, monitoring, and retraining in production environments"
+        },
+        {
+          "skill": "Containerization & Orchestration (Docker/K8s)",
+          "category": "DevOps & Cloud",
+          "demandPercentage": 80,
+          "description": "Building container images, writing Dockerfiles, managing Kubernetes clusters, and deploying containerized applications"
+        },
+        {
+          "skill": "CI/CD Pipeline Design & Automation",
+          "category": "DevOps & Cloud",
+          "demandPercentage": 78,
+          "description": "Designing automated build, test, and deployment pipelines using tools like GitHub Actions, Jenkins, or GitLab CI"
+        },
+        {
+          "skill": "Data Engineering & ETL Pipelines",
+          "category": "Data Engineering",
+          "demandPercentage": 75,
+          "description": "Building data ingestion, transformation, and loading pipelines; working with data warehouses and streaming systems"
+        },
+        {
+          "skill": "Application Security (OWASP Top 10)",
+          "category": "Security",
+          "demandPercentage": 71,
+          "description": "Securing applications against SQL injection, XSS, CSRF, and other OWASP vulnerabilities; implementing authentication and authorization"
+        },
+        {
+          "skill": "Frontend Frameworks (React/Angular/Vue)",
+          "category": "Frontend Development",
+          "demandPercentage": 86,
+          "description": "Building component-based single-page applications with state management, routing, and modern UI patterns"
+        },
+        {
+          "skill": "Database Design & Optimization",
+          "category": "Backend Development",
+          "demandPercentage": 77,
+          "description": "Designing normalized schemas, writing efficient queries, indexing strategies, and choosing between SQL and NoSQL databases"
+        },
+        {
+          "skill": "Version Control & Collaborative Git Workflows",
+          "category": "Software Engineering",
+          "demandPercentage": 92,
+          "description": "Using Git for branching, merging, rebasing, pull requests, and collaborative development workflows"
+        },
+        {
+          "skill": "Testing & Quality Assurance (TDD/BDD)",
+          "category": "Software Engineering",
+          "demandPercentage": 74,
+          "description": "Writing unit tests, integration tests, and end-to-end tests; practicing test-driven development; using testing frameworks"
+        },
+        {
+          "skill": "Agile & Project Management Methodologies",
+          "category": "Professional Skills",
+          "demandPercentage": 70,
+          "description": "Working in Scrum/Kanban teams, sprint planning, backlog management, and iterative delivery"
+        },
+        {
+          "skill": "Real-Time Systems & WebSocket Communication",
+          "category": "Backend Development",
+          "demandPercentage": 65,
+          "description": "Building real-time applications using WebSockets, Server-Sent Events, and pub/sub messaging patterns"
+        },
+        {
+          "skill": "Natural Language Processing & LLM Integration",
+          "category": "AI & Machine Learning",
+          "demandPercentage": 79,
+          "description": "Working with NLP models, prompt engineering, embedding-based search, and integrating LLMs into production applications"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "detect": {
+    "gaps": [
+      {
+        "skill": "API Design & RESTful Services",
+        "category": "Backend Development",
+        "severity": "critical",
+        "industryDemand": "89%",
+        "reason": "The syllabus covers HTTP protocol basics and client-server architecture but completely omits RESTful API design principles, route structuring, status codes, versioning, and API documentation — skills required in 89% of backend job postings."
+      },
+      {
+        "skill": "Cloud Infrastructure (AWS/GCP/Azure)",
+        "category": "DevOps & Cloud",
+        "severity": "critical",
+        "industryDemand": "85%",
+        "reason": "There is no coverage of cloud computing platforms, serverless functions, or cloud deployment. All coursework assumes local development environments."
+      },
+      {
+        "skill": "CI/CD Pipeline Design & Automation",
+        "category": "DevOps & Cloud",
+        "severity": "critical",
+        "industryDemand": "78%",
+        "reason": "The software engineering module covers SDLC theory but does not address automated build, test, or deployment pipelines — a fundamental practice in modern development teams."
+      },
+      {
+        "skill": "Containerization & Orchestration (Docker/K8s)",
+        "category": "DevOps & Cloud",
+        "severity": "high",
+        "industryDemand": "80%",
+        "reason": "No mention of Docker, containers, or Kubernetes. Students graduate without experience in containerized development environments used by 80% of employers."
+      },
+      {
+        "skill": "Machine Learning Pipeline Deployment",
+        "category": "MLOps & Data Science",
+        "severity": "high",
+        "industryDemand": "82%",
+        "reason": "While the syllabus introduces basic algorithms and data structures, it lacks any coverage of ML model training, evaluation, or deployment workflows."
+      },
+      {
+        "skill": "Natural Language Processing & LLM Integration",
+        "category": "AI & Machine Learning",
+        "severity": "high",
+        "industryDemand": "79%",
+        "reason": "No coverage of NLP, text processing, or LLM integration. Given the rapid growth of AI-powered applications, this is a significant gap for employability."
+      }
+    ],
+    "coveragePercentage": 38,
+    "totalSkillsAnalyzed": 15
+  },
+  "generate": {
+    "title": "Design a Patient Record API for a Rural Health Clinic",
+    "domain": "Healthcare",
+    "sdgAlignment": "SDG 3 — Good Health and Well-being",
+    "scenario": "Dr. Meera runs a primary health clinic in Wayanad, Kerala, serving 2,300 patients across 12 tribal villages. Currently, all patient records are maintained in paper registers, making it impossible to track medical histories, schedule follow-ups, or generate health reports for the district health office.\n\nThe district administration has approved a digital health initiative and needs a simple RESTful API that clinic staff can use through a basic web interface. The API must handle patient registration, medical history tracking, and appointment scheduling.\n\nYour task is to design the complete API specification — the routes, request/response schemas, and error handling — that a frontend developer could implement against.",
+    "requirements": [
+      "Design 5 RESTful endpoints covering patient CRUD operations and appointment scheduling (GET, POST, PUT, DELETE)",
+      "Define clear JSON request and response schemas for each endpoint with appropriate data types",
+      "Implement proper HTTP status codes for success (200, 201), client errors (400, 404), and server errors (500)",
+      "Include input validation rules for critical fields (e.g., patient name required, valid phone number format)",
+      "Design a simple token-based authentication flow for clinic staff access"
+    ],
+    "expectedOutput": "A complete API specification document with: route definitions (method + path), request body schemas, response schemas, status codes, and authentication flow description",
+    "hints": [
+      "Start with the data model — what fields does a Patient record need? (name, age, village, medical history, phone)",
+      "REST conventions: GET for reading, POST for creating, PUT for updating, DELETE for removing. Use plural nouns in paths (/api/patients)",
+      "For authentication, describe a simple flow: POST /api/auth/login returns a token, then include it as Authorization: Bearer <token> in subsequent requests"
+    ],
+    "difficulty": "intermediate",
+    "estimatedTime": "25 minutes"
+  },
+  "evaluate": {
+    "overallScore": 78,
+    "skillAcquired": true,
+    "strengths": [
+      "Correctly used RESTful conventions with proper HTTP verbs (GET, POST, PUT, DELETE) and clear resource-based URL naming",
+      "Well-structured JSON response schemas with consistent formatting across endpoints",
+      "Good error handling with appropriate HTTP status codes (400 for validation, 404 for missing resources)"
+    ],
+    "improvements": [
+      "Add pagination parameters (page, limit) to the GET /api/patients endpoint — real-world APIs serving 2,300+ patients need this",
+      "Include input validation details for request bodies (e.g., phone number regex, required vs optional fields)"
+    ],
+    "evidenceStatement": "The student demonstrated solid proficiency in RESTful API design by creating a well-structured CRUD API with proper HTTP methods, meaningful resource-based URLs, consistent JSON schemas, and appropriate error handling. The solution addresses a real healthcare scenario with practical considerations. Recommended development areas: pagination patterns, input validation middleware, and rate limiting."
+  }
+}
